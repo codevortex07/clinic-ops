@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+
+    font-family:Arial , sans-serif;
+    background-color: #f4f6f9;
+    color: #1f2937;
+}
+
+.topbar{
+    background-color: #ffffff;
+    padding: 20px 40px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.topbar p{
+    margin-top : 5px;
+    color: #6b7280;
+}
+
+/* Dashboard Layout */
+
+.dashboard{
+    padding:40px;
+}
+
+.welcome-section {
+    margin-bottom:30px;
+}
+
+.welcome-section h2 {
+    margin-bottom: 8px;
+}
+
+.welcome-section p {
+    color: #6b7280;
+}
+
+/* Dashboard statistics  */
+
+.stat-container {
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:20px;
+}
+
+.stat-card {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+}
+
+.stat-card h3 {
+    font-size: 15px;
+    color: #6b7280;
+    margin-bottom: 15px;
+}
+
+.stat-card p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #2563eb;
+}
